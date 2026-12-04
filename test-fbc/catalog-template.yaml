@@ -13,6 +13,6 @@ entries:
     name: stable
     package: trustee-operator
     schema: olm.channel
-  - image: registry.redhat.io/build-of-trustee/trustee-operator-bundle@sha256:80df16c7de43a8e573016dca11286d39e8f091c091e3f1639de4a5ef691d170e
+  - image: registry.redhat.io/build-of-trustee/trustee-operator-bundle@sha256:bd50e4f466d1c8cde621bbac55908b5906d8b9d77119de18eedb968fe0ec4fc9
     schema: olm.bundle
 schema: olm.template.basic
